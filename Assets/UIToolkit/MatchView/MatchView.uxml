@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <Style src="project://database/Assets/UIToolkit/TemplateStyleSheet.uss?fileID=7433441132597879392&amp;guid=f5894c9d97a5b334fb951afee4f0740a&amp;type=3#TemplateStyleSheet" />
+    <ui:VisualElement name="match" class="canvas" style="align-items: stretch; justify-content: space-between; color: rgba(27, 27, 27, 0); background-color: rgba(54, 54, 54, 0); -unity-background-image-tint-color: rgba(255, 255, 255, 0); opacity: 1; visibility: visible;">
+        <!-- Timer at center top -->
+        <ui:Label text="05:00" display-tooltip-when-elided="true" name="timerLabel" class="label" style="color: rgb(209, 48, 48); text-shadow: 2px 2px 0 rgb(115, 11, 11); align-self: center; margin-top: 20px; font-size: 48px;" />
+        
+        <!-- Spacer to push button to bottom -->
+        <ui:VisualElement style="flex-grow: 1;" />
+        
+        <!-- Win button at bottom left -->
+        <ui:Button text="Win" display-tooltip-when-elided="true" name="winButton" class="button" style="font-size: 24px; width: 120px; height: 60px; align-self: flex-end; margin: 20px;" />
+    </ui:VisualElement>
+</ui:UXML>
